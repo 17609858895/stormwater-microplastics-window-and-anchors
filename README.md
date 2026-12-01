@@ -12,6 +12,7 @@ python scripts/01_clean_data.py
 python scripts/03_level_models_fewshot.py
 python scripts/04_alpha_harmonisation_risk.py
 python scripts/06_ceiling_design_unified.py
+python scripts/11_paired_anchors.py
 ```
 
 Only the analysis code is distributed in this repository. Cite the primary data release and respect the terms on its landing page.
